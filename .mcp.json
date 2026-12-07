@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "pvbiz": {
+      "type": "http",
+      "url": "https://mcp.pvbiz.co.za/mcp"
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "pvbiz",
+  "owner": {
+    "name": "PVBiz",
+    "email": "support@pvbiz.co.za"
+  },
+  "metadata": {
+    "description": "PVBiz plugins for Claude Code"
+  },
+  "plugins": [
+    {
+      "name": "pvbiz",
+      "description": "Ask Claude about your PVBiz solar fleet: plants, live power, energy totals, alerts, forecasts, performance, savings and reports. Read-only.",
+      "source": "./",
+      "category": "monitoring",
+      "homepage": "https://www.pvbiz.co.za/ai/",
+      "tags": [
+        "solar",
+        "pv",
+        "monitoring",
+        "energy",
+        "mcp"
+      ]
+    }
+  ]
+}

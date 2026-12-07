@@ -1,0 +1,24 @@
+{
+  "name": "pvbiz",
+  "version": "0.1.0",
+  "description": "Ask Claude about your PVBiz solar fleet: plants, live power, energy totals, alerts, forecasts, performance, savings and reports, through the PVBiz MCP server. Read-only.",
+  "author": {
+    "name": "PVBiz",
+    "email": "support@pvbiz.co.za",
+    "url": "https://www.pvbiz.co.za"
+  },
+  "homepage": "https://www.pvbiz.co.za/ai/",
+  "repository": "https://github.com/pvbiz-za/pvbiz-claude-plugin",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://app.pvbiz.co.za/legal/privacy",
+  "icon": ".claude-plugin/icon.png",
+  "keywords": [
+    "pvbiz",
+    "solar",
+    "pv",
+    "monitoring",
+    "energy",
+    "inverter",
+    "mcp"
+  ]
+}
